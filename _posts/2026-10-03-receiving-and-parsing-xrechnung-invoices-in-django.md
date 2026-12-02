@@ -211,4 +211,6 @@ Every German business running on Django will need to solve this problem, and mos
 
 django-xrechnung is open source under the BSD license, currently in beta, and its [documentation](https://django-xrechnung.readthedocs.io/en/stable/how-to/receive-documents.html) covers the receiving workflow in detail. Its scope is still limited — German parties, EUR, and a defined set of profiles — and it says so in its [supported-invoice reference](https://django-xrechnung.readthedocs.io/en/stable/reference/supported-invoices.html) rather than pretending otherwise.
 
+If you want to see the receiving pipeline at work before installing anything, [www.belegprobe.de](https://www.belegprobe.de) is a small site I run on top of django-xrechnung. Upload an XRechnung, ZUGFeRD or Factur-X file — or pick one of the sample invoices — and it shows the validation verdict, a readable view of the invoice, and whether the amounts add up. Files are checked in memory and discarded, and the result is deleted after 15 minutes. It is still an online validator, though, so the point from Rule 2 applies: for your real purchasing data, run the checks on your own infrastructure.
+
 If you are receiving e-invoices in Django, I would like to hear what arrives in your inbox. Especially the invoices that don't fit.

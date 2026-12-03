@@ -44,14 +44,6 @@ permalink: /projects/
       </div>
     </article>
     <article class="project-card">
-      <p class="eyebrow">Composable publishing</p>
-      <h2>djangocms-stories</h2>
-      <p>A lean foundation for multilingual storytelling that combines django CMS placeholders with specialized applications for workflows such as versioning and moderation.</p>
-      <div class="project-links">
-        <a class="text-link" href="https://github.com/django-cms/djangocms-stories">GitHub&nbsp; ↗</a>
-      </div>
-    </article>
-    <article class="project-card">
       <p class="eyebrow">Reusable interaction</p>
       <h2>djangocms-form-builder</h2>
       <p>Treating forms as reusable content objects: editors compose them with familiar components while applications retain control of validation, actions, and business logic.</p>
@@ -87,6 +79,7 @@ permalink: /projects/
     <div>
       <p>Core packages for multilingual content, editorial workflows, and reusable content components.</p>
       <div class="other-projects">
+        <a href="https://github.com/django-cms/djangocms-stories">djangocms-stories</a>
         <a href="https://github.com/django-cms/djangocms-versioning">djangocms-versioning</a>
         <a href="https://github.com/django-cms/djangocms-moderation">djangocms-moderation</a>
         <a href="https://github.com/django-cms/djangocms-text">djangocms-text</a>

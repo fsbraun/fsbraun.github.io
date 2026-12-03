@@ -59,6 +59,15 @@ permalink: /projects/
         <a class="text-link" href="https://github.com/django-cms/djangocms-form-builder">GitHub&nbsp; ↗</a>
       </div>
     </article>
+    <article class="project-card">
+      <p class="eyebrow">Structured documents</p>
+      <h2>django-xrechnung</h2>
+      <p>A reusable Django application for issuing and receiving XRechnung e-invoices—treating an incoming invoice as untrusted input, legal evidence, and business data at once.</p>
+      <div class="project-links">
+        <a class="text-link" href="https://codeberg.org/fsbraun/django-xrechnung">Codeberg&nbsp; ↗</a>&nbsp;&nbsp;
+        <a class="text-link" href="{{ '/writing/receiving-and-parsing-xrechnung-invoices-in-django/' | relative_url }}">Article&nbsp; →</a>
+      </div>
+    </article>
     <article class="project-card experimental">
       <h2>djangocms-automation</h2>
       <p>Exploring how workflows, automation, and AI agents can become composable application capabilities.</p>
@@ -87,7 +96,6 @@ permalink: /projects/
         <a href="https://github.com/fsbraun/djangocms-simple-admin-style">djangocms-simple-admin-style</a>
         <a href="https://github.com/fsbraun/djangocms-timed-publishing">djangocms-timed-publishing</a>
         <a href="https://github.com/django-parler/django-parler">django-parler</a>
-        <a href="https://codeberg.org/fsbraun/django-xrechnung">django-xrechnung</a>
       </div>
     </div>
   </div>

@@ -57,6 +57,7 @@ permalink: /projects/
       <p>A reusable Django application for issuing and receiving XRechnung e-invoices—treating an incoming invoice as untrusted input, legal evidence, and business data at once.</p>
       <div class="project-links">
         <a class="text-link" href="https://codeberg.org/fsbraun/django-xrechnung">Codeberg&nbsp; ↗</a>&nbsp;&nbsp;
+        <a class="text-link" href="https://www.belegprobe.de">belegprobe.de&nbsp; ↗</a>&nbsp;&nbsp;
         <a class="text-link" href="{{ '/writing/receiving-and-parsing-xrechnung-invoices-in-django/' | relative_url }}">Article&nbsp; →</a>
       </div>
     </article>
